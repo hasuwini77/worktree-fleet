@@ -61,6 +61,15 @@ bash skills/fleet/tests/fleet-watch.test.sh
 bash plugin/board.test.sh
 ```
 
+## More Herdr tools
+
+- [herdr-follow-cwd](https://github.com/hasuwini77/herdr-follow-cwd) — workspace labels follow the directory your panes live in
+- [herdr-tab-git](https://github.com/hasuwini77/herdr-tab-git) — git branch and status per tab in the Spaces sidebar
+- [herdr-spinner](https://github.com/hasuwini77/herdr-spinner) — animated spinner for panes in the working state
+- [herdr-quest](https://github.com/hasuwini77/herdr-quest) — your agents as an RPG party in the terminal
+- [herdr-lagom](https://github.com/hasuwini77/herdr-lagom) — layout and six WCAG-checked themes
+- [herdr-inside](https://github.com/hasuwini77/herdr-inside) — how Herdr works, read from its source
+
 ## License
 
 MIT
